@@ -48,16 +48,16 @@ https://github.com/AshsCSWork/unit8_lab1
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
-- There were no cases that failed, so there was nothing to fix.
+- None of my own tests failed, but the zyBooks version of Task 3 failed.
 
 ## What was the issue in the code?
-- I didn't find a logical issue in sumRange. The loop starts at start, runs through end inclusively using <=, and adds each number to a sum that starts at 0. The tests confirm it handles a normal range, a single value, and negative numbers.
+- When start was greater than end, the loop never ran and returned 0.
 
 ## What change did you make to fix it?
-- No code change was needed.
+- I added a check that swaps start and end when they're out of order.
 
 ## How did the tests help guide your fix?
-- Running the tests first showed me this method was already correct, so I didn't waste time changing working code.
+- The failed zyBooks test showed me a case I hadn't covered, and I added my own test for it.
 
 ---
 
