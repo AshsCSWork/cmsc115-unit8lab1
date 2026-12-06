@@ -26,3 +26,19 @@ I swapped the incorrect labels with the right ones so scores of 90 and above ret
 
 ## How did the tests help guide your fix?
 The failure messages showed the expected and actual values. For a score of 95, "Exceeds" was expected but "Meets" was returned, showing me that the labels were reversed. The failing score of 80 showed that the boundary was off by one.
+
+---
+
+# Commit 3: Task 2 (sumEvenNumbers)
+
+## Which test in Task2Test were failing before your fix?
+mixed, noEvens, and empty all failed with ArrayIndexOutOfBoundsException.
+
+## What was the issue in the code?
+The loop condition used i <= values.length, os it tried to read one index past the end of the array. The sum also started at 1 instead of 0, which would've added an extra 1 to every result.
+
+## What change did you make to fix it?
+I changed the loop to i < values.length and initialized sum to 0.
+
+## How did the tests help guide your fix?
+The exception messages pointed to the loop going one step too far. The empty test showed the crash even with an empty array. After that fix, the expected values would have shown the extra 1  from the starting sum.
