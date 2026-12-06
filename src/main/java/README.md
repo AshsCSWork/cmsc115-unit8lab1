@@ -58,3 +58,37 @@ https://github.com/AshsCSWork/unit8_lab1
 
 ## How did the tests help guide your fix?
 - Running the tests first showed me this method was already correct, so I didn't waste time changing working code.
+
+---
+
+# Overall Reflection
+
+
+## Which task was the easiest to fix? Why?
+- Task 3, because the method was already correct so there was nothing to change.
+
+
+## Which task was the most difficult? Why?
+- Task 2, because it had two seperate bugs. The wrong starting value for sum was initially hidden by the loop crashing with an ArrayIndexOutOfBoundsException.
+
+
+## How did Git help you track your progress through the debugging process?
+- Each commit saved one fix with a clear message, so I could see exactly what changed for each task. If a change had broken something, I could have gone back to an earlier commit.
+
+
+##  Why is it important to make small, frequent commits when debugging code?
+- When each commit holds one change, it's easy to tell which change fixed a problem or caused a new one. Small commits are also easier to undo and easier for someone else to review, versus not doing so and needing to spend more time debugging.
+
+
+## What did you learn about using JUnit tests to guide debugging?
+- The failing tests and their expected/actual output told me exactly which inputs were wrong, such as 80 returning "Does Not Meet". They also let me confirm each fix right away by re-running them.
+
+---
+
+# Commit 5: Final Reflection
+
+## What did you complete or update before making this final commit?
+- I filled in my name and repository URL, the reflections for all three tasks, and the overall reflection questions, and I checked that every section was complete.
+
+## Why is it useful to document your work after completing a programming task?
+- Writing down what was wrong and how it was fixed helps me remember it later. It also helps other people understand the changes without reading every line of code.
